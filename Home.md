@@ -1,0 +1,1 @@
+A customer uses Pure360, which has all the required mechanisms despite being US-based.
